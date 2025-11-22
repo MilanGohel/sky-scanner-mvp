@@ -1,0 +1,142 @@
+.flight-detail-page {
+    padding: var(--space-4);
+    max-width: 800px;
+    margin: 0 auto;
+}
+
+.back-link {
+    display: flex;
+    align-items: center;
+    gap: var(--space-2);
+    color: var(--color-text-secondary);
+    margin-bottom: var(--space-4);
+    font-weight: var(--font-weight-medium);
+}
+
+.back-link:hover {
+    color: var(--color-accent);
+}
+
+.detail-header {
+    margin-bottom: var(--space-6);
+}
+
+.detail-header h1 {
+    font-size: var(--font-size-xl);
+    color: var(--color-text);
+}
+
+.flight-id {
+    font-size: var(--font-size-sm);
+    color: var(--color-text-secondary);
+    margin-top: var(--space-1);
+}
+
+.detail-section {
+    background-color: var(--color-white);
+    border: 1px solid var(--color-border);
+    border-radius: 8px;
+    padding: var(--space-6);
+    margin-bottom: var(--space-4);
+}
+
+.detail-section h2 {
+    font-size: var(--font-size-lg);
+    margin-bottom: var(--space-4);
+    padding-bottom: var(--space-2);
+    border-bottom: 1px solid var(--color-border);
+}
+
+.itinerary-item {
+    display: flex;
+    align-items: center;
+    gap: var(--space-2);
+    margin-bottom: var(--space-4);
+    font-weight: var(--font-weight-medium);
+}
+
+.itinerary-timeline {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    text-align: center;
+}
+
+.timeline-point strong {
+    display: block;
+    font-size: var(--font-size-lg);
+}
+
+.timeline-point p {
+    color: var(--color-text-secondary);
+}
+
+.timeline-line {
+    flex: 1;
+    height: 2px;
+    background-color: var(--color-border);
+    margin: 0 var(--space-4);
+    position: relative;
+    display: flex;
+    justify-content: center;
+}
+
+.timeline-line span {
+    background-color: var(--color-white);
+    padding: 0 var(--space-2);
+    color: var(--color-text-secondary);
+    font-size: var(--font-size-sm);
+    position: relative;
+    top: -10px;
+}
+
+.amenities-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap: var(--space-4);
+}
+
+.amenity-item {
+    display: flex;
+    align-items: center;
+    gap: var(--space-3);
+    padding: var(--space-3);
+    border: 1px solid var(--color-border);
+    border-radius: 4px;
+    color: var(--color-text-secondary);
+}
+
+.amenity-item.active {
+    color: var(--color-text);
+    border-color: var(--color-accent);
+    background-color: rgba(204, 85, 0, 0.05);
+}
+
+.booking-section {
+    margin-top: var(--space-6);
+    text-align: center;
+}
+
+.book-button.large {
+    display: inline-block;
+    padding: var(--space-4) var(--space-8);
+    font-size: var(--font-size-lg);
+    text-decoration: none;
+}
+
+/* Update FlightCard link style */
+.flight-card-link {
+    display: grid;
+    grid-template-columns: 1.5fr 3fr 1.5fr;
+    gap: var(--space-4);
+    align-items: center;
+    text-decoration: none;
+    color: inherit;
+    flex: 1;
+}
+
+@media (max-width: 768px) {
+    .flight-card-link {
+        grid-template-columns: 1fr;
+    }
+}

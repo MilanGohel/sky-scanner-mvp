@@ -1,0 +1,996 @@
+[
+  {
+    "id": "fl_1_glnb8ra7o",
+    "airline": "Singapore Airlines",
+    "airline_code": "SQ",
+    "flight_number": "SQ454",
+    "origin": {
+      "city": "Tokyo",
+      "iata": "HND",
+      "airport": "Haneda Airport"
+    },
+    "destination": {
+      "city": "Paris",
+      "iata": "CDG",
+      "airport": "Charles de Gaulle Airport"
+    },
+    "departure": "2025-11-28T15:15:00.000Z",
+    "arrival": "2025-11-28T19:24:00.000Z",
+    "duration_minutes": 249,
+    "stops": 1,
+    "stop_airports": [
+      "JFK"
+    ],
+    "aircraft": "Boeing 777",
+    "cabin": "Economy",
+    "fare": {
+      "amount": 224,
+      "currency": "USD",
+      "baggage_included": true,
+      "refundable": false,
+      "taxes": 33,
+      "fees": 11,
+      "total": 268
+    },
+    "amenities": {
+      "wifi": true,
+      "meals": true,
+      "power": true
+    },
+    "booking_url": "https://www.example.com/book/SQ454"
+  },
+  {
+    "id": "fl_2_4hm9k8a8o",
+    "airline": "Emirates",
+    "airline_code": "EK",
+    "flight_number": "EK366",
+    "origin": {
+      "city": "Paris",
+      "iata": "CDG",
+      "airport": "Charles de Gaulle Airport"
+    },
+    "destination": {
+      "city": "New York",
+      "iata": "JFK",
+      "airport": "John F. Kennedy International Airport"
+    },
+    "departure": "2025-11-25T04:10:00.000Z",
+    "arrival": "2025-11-25T15:25:00.000Z",
+    "duration_minutes": 675,
+    "stops": 2,
+    "stop_airports": [
+      "LHR",
+      "LAX"
+    ],
+    "aircraft": "Boeing 787",
+    "cabin": "First",
+    "fare": {
+      "amount": 2187,
+      "currency": "USD",
+      "baggage_included": true,
+      "refundable": false,
+      "taxes": 328,
+      "fees": 109,
+      "total": 2624
+    },
+    "amenities": {
+      "wifi": true,
+      "meals": true,
+      "power": false
+    },
+    "booking_url": "https://www.example.com/book/EK366"
+  },
+  {
+    "id": "fl_3_iuvm1irsm",
+    "airline": "Air France",
+    "airline_code": "AF",
+    "flight_number": "AF236",
+    "origin": {
+      "city": "Singapore",
+      "iata": "SIN",
+      "airport": "Changi Airport"
+    },
+    "destination": {
+      "city": "Paris",
+      "iata": "CDG",
+      "airport": "Charles de Gaulle Airport"
+    },
+    "departure": "2025-11-24T01:27:00.000Z",
+    "arrival": "2025-11-24T09:54:00.000Z",
+    "duration_minutes": 507,
+    "stops": 0,
+    "stop_airports": [],
+    "aircraft": "Boeing 777",
+    "cabin": "Premium Economy",
+    "fare": {
+      "amount": 636,
+      "currency": "USD",
+      "baggage_included": true,
+      "refundable": true,
+      "taxes": 95,
+      "fees": 31,
+      "total": 762
+    },
+    "amenities": {
+      "wifi": false,
+      "meals": true,
+      "power": false
+    },
+    "booking_url": "https://www.example.com/book/AF236"
+  },
+  {
+    "id": "fl_4_86n1dc5je",
+    "airline": "Delta Air Lines",
+    "airline_code": "DL",
+    "flight_number": "DL484",
+    "origin": {
+      "city": "Singapore",
+      "iata": "SIN",
+      "airport": "Changi Airport"
+    },
+    "destination": {
+      "city": "Tokyo",
+      "iata": "HND",
+      "airport": "Haneda Airport"
+    },
+    "departure": "2025-11-23T02:28:00.000Z",
+    "arrival": "2025-11-23T09:56:00.000Z",
+    "duration_minutes": 448,
+    "stops": 1,
+    "stop_airports": [
+      "DXB"
+    ],
+    "aircraft": "Boeing 737",
+    "cabin": "Economy",
+    "fare": {
+      "amount": 324,
+      "currency": "USD",
+      "baggage_included": false,
+      "refundable": true,
+      "taxes": 48,
+      "fees": 16,
+      "total": 388
+    },
+    "amenities": {
+      "wifi": true,
+      "meals": true,
+      "power": true
+    },
+    "booking_url": "https://www.example.com/book/DL484"
+  },
+  {
+    "id": "fl_5_nlc91ojsc",
+    "airline": "Delta Air Lines",
+    "airline_code": "DL",
+    "flight_number": "DL262",
+    "origin": {
+      "city": "Dubai",
+      "iata": "DXB",
+      "airport": "Dubai International Airport"
+    },
+    "destination": {
+      "city": "London",
+      "iata": "LHR",
+      "airport": "Heathrow Airport"
+    },
+    "departure": "2025-11-27T15:08:00.000Z",
+    "arrival": "2025-11-28T01:10:00.000Z",
+    "duration_minutes": 602,
+    "stops": 2,
+    "stop_airports": [
+      "LAX",
+      "HND"
+    ],
+    "aircraft": "Boeing 777",
+    "cabin": "Business",
+    "fare": {
+      "amount": 1203,
+      "currency": "USD",
+      "baggage_included": false,
+      "refundable": true,
+      "taxes": 180,
+      "fees": 60,
+      "total": 1443
+    },
+    "amenities": {
+      "wifi": false,
+      "meals": true,
+      "power": true
+    },
+    "booking_url": "https://www.example.com/book/DL262"
+  },
+  {
+    "id": "fl_6_181qp87nl",
+    "airline": "Emirates",
+    "airline_code": "EK",
+    "flight_number": "EK396",
+    "origin": {
+      "city": "Tokyo",
+      "iata": "HND",
+      "airport": "Haneda Airport"
+    },
+    "destination": {
+      "city": "Los Angeles",
+      "iata": "LAX",
+      "airport": "Los Angeles International Airport"
+    },
+    "departure": "2025-11-25T13:21:00.000Z",
+    "arrival": "2025-11-26T02:28:00.000Z",
+    "duration_minutes": 787,
+    "stops": 1,
+    "stop_airports": [
+      "DXB"
+    ],
+    "aircraft": "Boeing 787",
+    "cabin": "Premium Economy",
+    "fare": {
+      "amount": 740,
+      "currency": "USD",
+      "baggage_included": true,
+      "refundable": true,
+      "taxes": 111,
+      "fees": 37,
+      "total": 888
+    },
+    "amenities": {
+      "wifi": true,
+      "meals": true,
+      "power": false
+    },
+    "booking_url": "https://www.example.com/book/EK396"
+  },
+  {
+    "id": "fl_7_f7ieg9zdq",
+    "airline": "Delta Air Lines",
+    "airline_code": "DL",
+    "flight_number": "DL448",
+    "origin": {
+      "city": "London",
+      "iata": "LHR",
+      "airport": "Heathrow Airport"
+    },
+    "destination": {
+      "city": "Paris",
+      "iata": "CDG",
+      "airport": "Charles de Gaulle Airport"
+    },
+    "departure": "2025-11-26T03:09:00.000Z",
+    "arrival": "2025-11-26T09:53:00.000Z",
+    "duration_minutes": 404,
+    "stops": 0,
+    "stop_airports": [],
+    "aircraft": "Boeing 777",
+    "cabin": "First",
+    "fare": {
+      "amount": 1812,
+      "currency": "USD",
+      "baggage_included": true,
+      "refundable": false,
+      "taxes": 271,
+      "fees": 90,
+      "total": 2173
+    },
+    "amenities": {
+      "wifi": false,
+      "meals": true,
+      "power": true
+    },
+    "booking_url": "https://www.example.com/book/DL448"
+  },
+  {
+    "id": "fl_8_jv6v5o0jx",
+    "airline": "Air France",
+    "airline_code": "AF",
+    "flight_number": "AF830",
+    "origin": {
+      "city": "Frankfurt",
+      "iata": "FRA",
+      "airport": "Frankfurt Airport"
+    },
+    "destination": {
+      "city": "London",
+      "iata": "LHR",
+      "airport": "Heathrow Airport"
+    },
+    "departure": "2025-11-24T01:24:00.000Z",
+    "arrival": "2025-11-24T12:40:00.000Z",
+    "duration_minutes": 676,
+    "stops": 2,
+    "stop_airports": [
+      "JFK",
+      "HND"
+    ],
+    "aircraft": "Airbus A350",
+    "cabin": "First",
+    "fare": {
+      "amount": 2190,
+      "currency": "USD",
+      "baggage_included": false,
+      "refundable": true,
+      "taxes": 328,
+      "fees": 109,
+      "total": 2627
+    },
+    "amenities": {
+      "wifi": false,
+      "meals": true,
+      "power": true
+    },
+    "booking_url": "https://www.example.com/book/AF830"
+  },
+  {
+    "id": "fl_9_o6o5kn5cg",
+    "airline": "Singapore Airlines",
+    "airline_code": "SQ",
+    "flight_number": "SQ391",
+    "origin": {
+      "city": "Tokyo",
+      "iata": "HND",
+      "airport": "Haneda Airport"
+    },
+    "destination": {
+      "city": "Paris",
+      "iata": "CDG",
+      "airport": "Charles de Gaulle Airport"
+    },
+    "departure": "2025-11-24T16:11:00.000Z",
+    "arrival": "2025-11-24T19:57:00.000Z",
+    "duration_minutes": 226,
+    "stops": 0,
+    "stop_airports": [],
+    "aircraft": "Airbus A350",
+    "cabin": "Business",
+    "fare": {
+      "amount": 766,
+      "currency": "USD",
+      "baggage_included": true,
+      "refundable": false,
+      "taxes": 115,
+      "fees": 38,
+      "total": 919
+    },
+    "amenities": {
+      "wifi": true,
+      "meals": true,
+      "power": false
+    },
+    "booking_url": "https://www.example.com/book/SQ391"
+  },
+  {
+    "id": "fl_10_b6x01b99g",
+    "airline": "Lufthansa",
+    "airline_code": "LH",
+    "flight_number": "LH184",
+    "origin": {
+      "city": "London",
+      "iata": "LHR",
+      "airport": "Heathrow Airport"
+    },
+    "destination": {
+      "city": "Dubai",
+      "iata": "DXB",
+      "airport": "Dubai International Airport"
+    },
+    "departure": "2025-11-29T06:24:00.000Z",
+    "arrival": "2025-11-29T17:39:00.000Z",
+    "duration_minutes": 675,
+    "stops": 1,
+    "stop_airports": [
+      "CDG"
+    ],
+    "aircraft": "Airbus A320",
+    "cabin": "First",
+    "fare": {
+      "amount": 2187,
+      "currency": "USD",
+      "baggage_included": false,
+      "refundable": false,
+      "taxes": 328,
+      "fees": 109,
+      "total": 2624
+    },
+    "amenities": {
+      "wifi": true,
+      "meals": true,
+      "power": true
+    },
+    "booking_url": "https://www.example.com/book/LH184"
+  },
+  {
+    "id": "fl_11_6vrxqbj0p",
+    "airline": "Air France",
+    "airline_code": "AF",
+    "flight_number": "AF246",
+    "origin": {
+      "city": "Tokyo",
+      "iata": "HND",
+      "airport": "Haneda Airport"
+    },
+    "destination": {
+      "city": "London",
+      "iata": "LHR",
+      "airport": "Heathrow Airport"
+    },
+    "departure": "2025-11-29T12:07:00.000Z",
+    "arrival": "2025-11-29T18:49:00.000Z",
+    "duration_minutes": 402,
+    "stops": 1,
+    "stop_airports": [
+      "CDG"
+    ],
+    "aircraft": "Airbus A350",
+    "cabin": "Premium Economy",
+    "fare": {
+      "amount": 451,
+      "currency": "USD",
+      "baggage_included": true,
+      "refundable": true,
+      "taxes": 67,
+      "fees": 22,
+      "total": 540
+    },
+    "amenities": {
+      "wifi": false,
+      "meals": true,
+      "power": true
+    },
+    "booking_url": "https://www.example.com/book/AF246"
+  },
+  {
+    "id": "fl_12_u44hfhkjs",
+    "airline": "Singapore Airlines",
+    "airline_code": "SQ",
+    "flight_number": "SQ762",
+    "origin": {
+      "city": "Dubai",
+      "iata": "DXB",
+      "airport": "Dubai International Airport"
+    },
+    "destination": {
+      "city": "Frankfurt",
+      "iata": "FRA",
+      "airport": "Frankfurt Airport"
+    },
+    "departure": "2025-11-28T06:37:00.000Z",
+    "arrival": "2025-11-28T13:10:00.000Z",
+    "duration_minutes": 393,
+    "stops": 1,
+    "stop_airports": [
+      "LHR"
+    ],
+    "aircraft": "Boeing 777",
+    "cabin": "First",
+    "fare": {
+      "amount": 1482,
+      "currency": "USD",
+      "baggage_included": false,
+      "refundable": false,
+      "taxes": 222,
+      "fees": 74,
+      "total": 1778
+    },
+    "amenities": {
+      "wifi": true,
+      "meals": true,
+      "power": true
+    },
+    "booking_url": "https://www.example.com/book/SQ762"
+  },
+  {
+    "id": "fl_13_uxncebq9t",
+    "airline": "British Airways",
+    "airline_code": "BA",
+    "flight_number": "BA771",
+    "origin": {
+      "city": "New York",
+      "iata": "JFK",
+      "airport": "John F. Kennedy International Airport"
+    },
+    "destination": {
+      "city": "Singapore",
+      "iata": "SIN",
+      "airport": "Changi Airport"
+    },
+    "departure": "2025-11-23T01:52:00.000Z",
+    "arrival": "2025-11-23T10:32:00.000Z",
+    "duration_minutes": 520,
+    "stops": 2,
+    "stop_airports": [
+      "LAX",
+      "CDG"
+    ],
+    "aircraft": "Boeing 777",
+    "cabin": "Economy",
+    "fare": {
+      "amount": 360,
+      "currency": "USD",
+      "baggage_included": true,
+      "refundable": true,
+      "taxes": 54,
+      "fees": 18,
+      "total": 432
+    },
+    "amenities": {
+      "wifi": true,
+      "meals": true,
+      "power": true
+    },
+    "booking_url": "https://www.example.com/book/BA771"
+  },
+  {
+    "id": "fl_14_t1q6y2me8",
+    "airline": "Emirates",
+    "airline_code": "EK",
+    "flight_number": "EK595",
+    "origin": {
+      "city": "Los Angeles",
+      "iata": "LAX",
+      "airport": "Los Angeles International Airport"
+    },
+    "destination": {
+      "city": "Frankfurt",
+      "iata": "FRA",
+      "airport": "Frankfurt Airport"
+    },
+    "departure": "2025-11-24T01:39:00.000Z",
+    "arrival": "2025-11-24T07:53:00.000Z",
+    "duration_minutes": 374,
+    "stops": 0,
+    "stop_airports": [],
+    "aircraft": "Boeing 777",
+    "cabin": "Economy",
+    "fare": {
+      "amount": 344,
+      "currency": "USD",
+      "baggage_included": true,
+      "refundable": true,
+      "taxes": 51,
+      "fees": 17,
+      "total": 412
+    },
+    "amenities": {
+      "wifi": true,
+      "meals": true,
+      "power": false
+    },
+    "booking_url": "https://www.example.com/book/EK595"
+  },
+  {
+    "id": "fl_15_wx7wzgsxi",
+    "airline": "Singapore Airlines",
+    "airline_code": "SQ",
+    "flight_number": "SQ407",
+    "origin": {
+      "city": "Tokyo",
+      "iata": "HND",
+      "airport": "Haneda Airport"
+    },
+    "destination": {
+      "city": "Singapore",
+      "iata": "SIN",
+      "airport": "Changi Airport"
+    },
+    "departure": "2025-11-27T08:15:00.000Z",
+    "arrival": "2025-11-27T13:19:00.000Z",
+    "duration_minutes": 304,
+    "stops": 1,
+    "stop_airports": [
+      "FRA"
+    ],
+    "aircraft": "Boeing 787",
+    "cabin": "Business",
+    "fare": {
+      "amount": 756,
+      "currency": "USD",
+      "baggage_included": true,
+      "refundable": true,
+      "taxes": 113,
+      "fees": 37,
+      "total": 906
+    },
+    "amenities": {
+      "wifi": true,
+      "meals": true,
+      "power": true
+    },
+    "booking_url": "https://www.example.com/book/SQ407"
+  },
+  {
+    "id": "fl_16_xkufblhf3",
+    "airline": "Delta Air Lines",
+    "airline_code": "DL",
+    "flight_number": "DL813",
+    "origin": {
+      "city": "Dubai",
+      "iata": "DXB",
+      "airport": "Dubai International Airport"
+    },
+    "destination": {
+      "city": "London",
+      "iata": "LHR",
+      "airport": "Heathrow Airport"
+    },
+    "departure": "2025-11-29T18:07:00.000Z",
+    "arrival": "2025-11-30T06:36:00.000Z",
+    "duration_minutes": 749,
+    "stops": 2,
+    "stop_airports": [
+      "LAX",
+      "SIN"
+    ],
+    "aircraft": "Airbus A350",
+    "cabin": "Business",
+    "fare": {
+      "amount": 1423,
+      "currency": "USD",
+      "baggage_included": true,
+      "refundable": false,
+      "taxes": 213,
+      "fees": 71,
+      "total": 1707
+    },
+    "amenities": {
+      "wifi": false,
+      "meals": true,
+      "power": true
+    },
+    "booking_url": "https://www.example.com/book/DL813"
+  },
+  {
+    "id": "fl_17_ow2tzrwwr",
+    "airline": "Air France",
+    "airline_code": "AF",
+    "flight_number": "AF568",
+    "origin": {
+      "city": "Paris",
+      "iata": "CDG",
+      "airport": "Charles de Gaulle Airport"
+    },
+    "destination": {
+      "city": "Singapore",
+      "iata": "SIN",
+      "airport": "Changi Airport"
+    },
+    "departure": "2025-11-23T08:02:00.000Z",
+    "arrival": "2025-11-23T20:43:00.000Z",
+    "duration_minutes": 761,
+    "stops": 1,
+    "stop_airports": [
+      "HND"
+    ],
+    "aircraft": "Airbus A320",
+    "cabin": "Premium Economy",
+    "fare": {
+      "amount": 720,
+      "currency": "USD",
+      "baggage_included": true,
+      "refundable": true,
+      "taxes": 108,
+      "fees": 36,
+      "total": 864
+    },
+    "amenities": {
+      "wifi": true,
+      "meals": true,
+      "power": false
+    },
+    "booking_url": "https://www.example.com/book/AF568"
+  },
+  {
+    "id": "fl_18_ccg0s7zvw",
+    "airline": "Singapore Airlines",
+    "airline_code": "SQ",
+    "flight_number": "SQ770",
+    "origin": {
+      "city": "London",
+      "iata": "LHR",
+      "airport": "Heathrow Airport"
+    },
+    "destination": {
+      "city": "Frankfurt",
+      "iata": "FRA",
+      "airport": "Frankfurt Airport"
+    },
+    "departure": "2025-11-27T09:37:00.000Z",
+    "arrival": "2025-11-27T18:07:00.000Z",
+    "duration_minutes": 510,
+    "stops": 1,
+    "stop_airports": [
+      "HND"
+    ],
+    "aircraft": "Airbus A350",
+    "cabin": "Business",
+    "fare": {
+      "amount": 1065,
+      "currency": "USD",
+      "baggage_included": true,
+      "refundable": true,
+      "taxes": 159,
+      "fees": 53,
+      "total": 1277
+    },
+    "amenities": {
+      "wifi": false,
+      "meals": true,
+      "power": true
+    },
+    "booking_url": "https://www.example.com/book/SQ770"
+  },
+  {
+    "id": "fl_19_bgfi7nx5s",
+    "airline": "Lufthansa",
+    "airline_code": "LH",
+    "flight_number": "LH765",
+    "origin": {
+      "city": "Singapore",
+      "iata": "SIN",
+      "airport": "Changi Airport"
+    },
+    "destination": {
+      "city": "Frankfurt",
+      "iata": "FRA",
+      "airport": "Frankfurt Airport"
+    },
+    "departure": "2025-11-24T04:20:00.000Z",
+    "arrival": "2025-11-24T08:32:00.000Z",
+    "duration_minutes": 252,
+    "stops": 1,
+    "stop_airports": [
+      "JFK"
+    ],
+    "aircraft": "Airbus A320",
+    "cabin": "Business",
+    "fare": {
+      "amount": 678,
+      "currency": "USD",
+      "baggage_included": true,
+      "refundable": true,
+      "taxes": 101,
+      "fees": 33,
+      "total": 812
+    },
+    "amenities": {
+      "wifi": true,
+      "meals": true,
+      "power": true
+    },
+    "booking_url": "https://www.example.com/book/LH765"
+  },
+  {
+    "id": "fl_20_np55lcuek",
+    "airline": "Singapore Airlines",
+    "airline_code": "SQ",
+    "flight_number": "SQ933",
+    "origin": {
+      "city": "Tokyo",
+      "iata": "HND",
+      "airport": "Haneda Airport"
+    },
+    "destination": {
+      "city": "Frankfurt",
+      "iata": "FRA",
+      "airport": "Frankfurt Airport"
+    },
+    "departure": "2025-11-23T10:20:00.000Z",
+    "arrival": "2025-11-23T19:23:00.000Z",
+    "duration_minutes": 543,
+    "stops": 0,
+    "stop_airports": [],
+    "aircraft": "Boeing 777",
+    "cabin": "First",
+    "fare": {
+      "amount": 2229,
+      "currency": "USD",
+      "baggage_included": true,
+      "refundable": true,
+      "taxes": 334,
+      "fees": 111,
+      "total": 2674
+    },
+    "amenities": {
+      "wifi": true,
+      "meals": true,
+      "power": true
+    },
+    "booking_url": "https://www.example.com/book/SQ933"
+  },
+  {
+    "id": "fl_21_k5w62agmx",
+    "airline": "Lufthansa",
+    "airline_code": "LH",
+    "flight_number": "LH725",
+    "origin": {
+      "city": "Frankfurt",
+      "iata": "FRA",
+      "airport": "Frankfurt Airport"
+    },
+    "destination": {
+      "city": "Los Angeles",
+      "iata": "LAX",
+      "airport": "Los Angeles International Airport"
+    },
+    "departure": "2025-11-24T05:02:00.000Z",
+    "arrival": "2025-11-24T16:42:00.000Z",
+    "duration_minutes": 700,
+    "stops": 0,
+    "stop_airports": [],
+    "aircraft": "Airbus A350",
+    "cabin": "Business",
+    "fare": {
+      "amount": 1620,
+      "currency": "USD",
+      "baggage_included": true,
+      "refundable": true,
+      "taxes": 243,
+      "fees": 81,
+      "total": 1944
+    },
+    "amenities": {
+      "wifi": true,
+      "meals": true,
+      "power": true
+    },
+    "booking_url": "https://www.example.com/book/LH725"
+  },
+  {
+    "id": "fl_22_39ls1d74u",
+    "airline": "United Airlines",
+    "airline_code": "UA",
+    "flight_number": "UA622",
+    "origin": {
+      "city": "New York",
+      "iata": "JFK",
+      "airport": "John F. Kennedy International Airport"
+    },
+    "destination": {
+      "city": "Tokyo",
+      "iata": "HND",
+      "airport": "Haneda Airport"
+    },
+    "departure": "2025-11-29T01:48:00.000Z",
+    "arrival": "2025-11-29T08:04:00.000Z",
+    "duration_minutes": 376,
+    "stops": 0,
+    "stop_airports": [],
+    "aircraft": "Boeing 777",
+    "cabin": "Business",
+    "fare": {
+      "amount": 1036,
+      "currency": "USD",
+      "baggage_included": false,
+      "refundable": true,
+      "taxes": 155,
+      "fees": 51,
+      "total": 1242
+    },
+    "amenities": {
+      "wifi": false,
+      "meals": true,
+      "power": false
+    },
+    "booking_url": "https://www.example.com/book/UA622"
+  },
+  {
+    "id": "fl_23_vmwsgigzd",
+    "airline": "British Airways",
+    "airline_code": "BA",
+    "flight_number": "BA642",
+    "origin": {
+      "city": "Los Angeles",
+      "iata": "LAX",
+      "airport": "Los Angeles International Airport"
+    },
+    "destination": {
+      "city": "Dubai",
+      "iata": "DXB",
+      "airport": "Dubai International Airport"
+    },
+    "departure": "2025-11-25T09:05:00.000Z",
+    "arrival": "2025-11-25T18:41:00.000Z",
+    "duration_minutes": 576,
+    "stops": 2,
+    "stop_airports": [
+      "HND",
+      "JFK"
+    ],
+    "aircraft": "Airbus A320",
+    "cabin": "Business",
+    "fare": {
+      "amount": 1164,
+      "currency": "USD",
+      "baggage_included": false,
+      "refundable": true,
+      "taxes": 174,
+      "fees": 58,
+      "total": 1396
+    },
+    "amenities": {
+      "wifi": true,
+      "meals": true,
+      "power": false
+    },
+    "booking_url": "https://www.example.com/book/BA642"
+  },
+  {
+    "id": "fl_24_uuzdjgdv6",
+    "airline": "Singapore Airlines",
+    "airline_code": "SQ",
+    "flight_number": "SQ262",
+    "origin": {
+      "city": "Paris",
+      "iata": "CDG",
+      "airport": "Charles de Gaulle Airport"
+    },
+    "destination": {
+      "city": "Dubai",
+      "iata": "DXB",
+      "airport": "Dubai International Airport"
+    },
+    "departure": "2025-11-25T14:59:00.000Z",
+    "arrival": "2025-11-26T00:50:00.000Z",
+    "duration_minutes": 591,
+    "stops": 2,
+    "stop_airports": [
+      "SIN",
+      "FRA"
+    ],
+    "aircraft": "Boeing 737",
+    "cabin": "First",
+    "fare": {
+      "amount": 1977,
+      "currency": "USD",
+      "baggage_included": false,
+      "refundable": false,
+      "taxes": 296,
+      "fees": 98,
+      "total": 2371
+    },
+    "amenities": {
+      "wifi": false,
+      "meals": true,
+      "power": true
+    },
+    "booking_url": "https://www.example.com/book/SQ262"
+  },
+  {
+    "id": "fl_25_mpl8j435v",
+    "airline": "Singapore Airlines",
+    "airline_code": "SQ",
+    "flight_number": "SQ763",
+    "origin": {
+      "city": "Tokyo",
+      "iata": "HND",
+      "airport": "Haneda Airport"
+    },
+    "destination": {
+      "city": "Singapore",
+      "iata": "SIN",
+      "airport": "Changi Airport"
+    },
+    "departure": "2025-11-25T04:52:00.000Z",
+    "arrival": "2025-11-25T13:00:00.000Z",
+    "duration_minutes": 488,
+    "stops": 2,
+    "stop_airports": [
+      "LAX",
+      "DXB"
+    ],
+    "aircraft": "Boeing 777",
+    "cabin": "Economy",
+    "fare": {
+      "amount": 344,
+      "currency": "USD",
+      "baggage_included": true,
+      "refundable": false,
+      "taxes": 51,
+      "fees": 17,
+      "total": 412
+    },
+    "amenities": {
+      "wifi": true,
+      "meals": true,
+      "power": false
+    },
+    "booking_url": "https://www.example.com/book/SQ763"
+  }
+]

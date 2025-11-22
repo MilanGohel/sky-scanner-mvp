@@ -1,0 +1,100 @@
+.filters-panel {
+    width: 280px;
+    background-color: var(--color-white);
+    border-right: 1px solid var(--color-border);
+    padding: var(--space-4);
+    height: 100%;
+    overflow-y: auto;
+    flex-shrink: 0;
+}
+
+.filters-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: var(--space-4);
+}
+
+.filters-header h2 {
+    font-size: var(--font-size-lg);
+    font-weight: var(--font-weight-bold);
+}
+
+.close-filters {
+    display: none;
+}
+
+.filter-group {
+    margin-bottom: var(--space-6);
+    border-bottom: 1px solid var(--color-border);
+    padding-bottom: var(--space-4);
+}
+
+.filter-group:last-child {
+    border-bottom: none;
+}
+
+.filter-group h3 {
+    font-size: var(--font-size-sm);
+    font-weight: var(--font-weight-semibold);
+    margin-bottom: var(--space-3);
+    color: var(--color-text);
+}
+
+.checkbox-label {
+    display: flex;
+    align-items: center;
+    gap: var(--space-2);
+    margin-bottom: var(--space-2);
+    font-size: var(--font-size-sm);
+    cursor: pointer;
+    color: var(--color-text-secondary);
+}
+
+.checkbox-label:hover {
+    color: var(--color-text);
+}
+
+.price-slider {
+    width: 100%;
+    margin-bottom: var(--space-2);
+}
+
+.price-label {
+    font-size: var(--font-size-sm);
+    color: var(--color-text-secondary);
+    text-align: right;
+}
+
+.filter-select {
+    width: 100%;
+    padding: var(--space-2);
+    border: 1px solid var(--color-border);
+    border-radius: 4px;
+    font-size: var(--font-size-sm);
+    background-color: var(--color-white);
+}
+
+/* Mobile Styles */
+@media (max-width: 768px) {
+    .filters-panel {
+        position: fixed;
+        top: 0;
+        left: 0;
+        width: 100%;
+        height: 100vh;
+        z-index: 1000;
+        transform: translateX(-100%);
+        transition: transform 0.3s ease;
+        border-right: none;
+    }
+
+    .filters-panel.open {
+        transform: translateX(0);
+    }
+
+    .close-filters {
+        display: block;
+        padding: var(--space-2);
+    }
+}
